@@ -1,2 +1,2 @@
 # Git Practice Project
-Practicing shell navigation Git basics and shiii.
+Practicing shell navigation and Git basics (main version).
